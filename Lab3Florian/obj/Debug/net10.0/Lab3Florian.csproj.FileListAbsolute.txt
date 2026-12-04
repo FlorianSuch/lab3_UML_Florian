@@ -1,0 +1,15 @@
+/workspaces/lab3_UML_Florian/Lab3Florian/bin/Debug/net10.0/Lab3Florian
+/workspaces/lab3_UML_Florian/Lab3Florian/bin/Debug/net10.0/Lab3Florian.deps.json
+/workspaces/lab3_UML_Florian/Lab3Florian/bin/Debug/net10.0/Lab3Florian.runtimeconfig.json
+/workspaces/lab3_UML_Florian/Lab3Florian/bin/Debug/net10.0/Lab3Florian.dll
+/workspaces/lab3_UML_Florian/Lab3Florian/bin/Debug/net10.0/Lab3Florian.pdb
+/workspaces/lab3_UML_Florian/Lab3Florian/obj/Debug/net10.0/Lab3Florian.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/lab3_UML_Florian/Lab3Florian/obj/Debug/net10.0/Lab3Florian.AssemblyInfoInputs.cache
+/workspaces/lab3_UML_Florian/Lab3Florian/obj/Debug/net10.0/Lab3Florian.AssemblyInfo.cs
+/workspaces/lab3_UML_Florian/Lab3Florian/obj/Debug/net10.0/Lab3Florian.csproj.CoreCompileInputs.cache
+/workspaces/lab3_UML_Florian/Lab3Florian/obj/Debug/net10.0/Lab3Florian.sourcelink.json
+/workspaces/lab3_UML_Florian/Lab3Florian/obj/Debug/net10.0/Lab3Florian.dll
+/workspaces/lab3_UML_Florian/Lab3Florian/obj/Debug/net10.0/refint/Lab3Florian.dll
+/workspaces/lab3_UML_Florian/Lab3Florian/obj/Debug/net10.0/Lab3Florian.pdb
+/workspaces/lab3_UML_Florian/Lab3Florian/obj/Debug/net10.0/Lab3Florian.genruntimeconfig.cache
+/workspaces/lab3_UML_Florian/Lab3Florian/obj/Debug/net10.0/ref/Lab3Florian.dll
